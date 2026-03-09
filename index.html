@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magdalena Integrated National High School (MINHS)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Magdalena Integrated National High School</h1>
+<p>(MINHS) High School Information System</p>
+</header>
+
+<nav>
+<a href="#" onclick="showSection('home')">Home</a>
+<a href="#" onclick="showSection('login')">Login</a>
+</nav>
+
+<div class="container">
+
+<!-- HOME SECTION -->
+<div id="home" class="card">
+<h2>Welcome to MINHS</h2>
+<p>
+Welcome to the official High School System of 
+<strong>Magdalena Integrated National High School (MINHS)</strong>.
+This platform helps students and teachers access announcements, school information,
+and future online services.
+</p>
+<div class="card">
+<h2>School Announcements</h2>
+<div class="announcement">📢 No ID No Entry.</div>
+<div class="announcement">📢 Enrollment for SY 2026–2027 starts on June 3.</div>
+<div class="announcement">📢 Grade 10 students prepare for upcoming exams.</div>
+</div>
+</div>
+
+<!-- LOGIN SECTION -->
+<div id="login" class="card hidden">
+<h2>Login</h2>
+<label for="role">Login as:</label>
+<select id="role">
+<option value="student">Student</option>
+<option value="teacher">Teacher</option>
+</select>
+<input type="text" id="username" placeholder="Username/ID">
+<input type="password" id="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<p id="message"></p>
+</div>
+
+<!-- STUDENT DASHBOARD -->
+<div id="studentDashboard" class="card hidden">
+<h2>Student Dashboard</h2>
+<p>Welcome, <span id="studentName"></span>!</p>
+<p>This is your dashboard where you can view grades, announcements, and upcoming events.</p>
+<button onclick="logout()">Logout</button>
+</div>
+
+<!-- TEACHER DASHBOARD -->
+<div id="teacherDashboard" class="card hidden">
+<h2>Teacher Dashboard</h2>
+<p>Welcome, <span id="teacherName"></span>!</p>
+<p>This is your dashboard where you can manage students, view schedules, and post announcements.</p>
+<button onclick="logout()">Logout</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 Magdalena Integrated National High School | MINHS System
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
